@@ -1,0 +1,21 @@
+{
+    "SchemaVersion":  1,
+    "ManifestFileName":  "HalouPayload.2.1.249.release-manifest.json",
+    "ManifestSha256":  "694f993f9240c366e70f59b1fd3bb30afd68afd40c77d4d0f108547dfaaab8e6",
+    "ManifestVersion":  "2.1.249",
+    "LocalInstallFileName":  "HalouPayload.2.1.249.dll",
+    "ArtifactFileName":  "HalouPayload.2.1.249.arx25.dll",
+    "ArtifactArxTag":  "arx25",
+    "ArtifactSha256":  "55e3b26d444fc594a35019d91b45ccb71eb5d6fe6119ff27474b5b9e68cf8c85",
+    "ArtifactSize":  2853888,
+    "MinHostApi":  2,
+    "ProductionReady":  true,
+    "SourceDirty":  false,
+    "LkgAllowed":  true,
+    "MandatoryEnabled":  false,
+    "MandatoryMinimumVersion":  "",
+    "MandatoryReason":  "",
+    "SignatureKeyId":  "formal-release-manifest-current-rsa2048-20260716",
+    "SignatureAlgorithm":  "RS256",
+    "SignaturePublicKeyFingerprintSha256":  "566aebe392508da22642f838392a3ce820f7339234043a9447a94478f5baae25"
+}
