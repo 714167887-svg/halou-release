@@ -3,11 +3,11 @@
     "pipeline":  "halou-suite-two-phase",
     "channel":  "dryrun-local",
     "trust_mode":  "formal",
-    "version":  "2.1.249",
-    "message":  "修复批量联动展开后，新图首次打开看不到订单信息表、零件参数表和部分尺寸标注的问题。",
-    "source_commit":  "eb80ab18553d1ec78b433511aba7164a70c9d937",
+    "version":  "2.1.250",
+    "message":  "修复批量联动和物料审阅时，检料表中单独备料的明细被相邻零件覆盖、误报重复而无法出图的问题。兼容以“件”或“支”为单位的独立明细。",
+    "source_commit":  "42b9592174d314c28ce571d562ef01dbb4423983",
     "source_dirty":  false,
-    "built_at_utc":  "2026-12-16T04:36:53.5185061Z",
+    "built_at_utc":  "2026-12-19T11:58:42.3943126Z",
     "default_arx_tag":  "arx24",
     "arx_tags":  [
                      "arx23",
@@ -34,7 +34,7 @@
                   },
     "rollback":  {
                      "lkg_allowed":  true,
-                     "fallback_version":  "2.1.248",
+                     "fallback_version":  "2.1.249",
                      "deny_downgrade_below":  ""
                  },
     "build_provenance":  {
@@ -43,8 +43,8 @@
                              "build_skipped":  false,
                              "skip_installer":  false,
                              "fast_payload":  true,
-                             "lkg_reuse_version":  "2.1.248",
-                             "lkg_reuse_source_commit":  "0fec37e7a01c2dfe3df4bf47ed77ff2d04a3d614",
+                             "lkg_reuse_version":  "2.1.249",
+                             "lkg_reuse_source_commit":  "eb80ab18553d1ec78b433511aba7164a70c9d937",
                              "required_production_tags":  [
                                                               "arx23",
                                                               "arx24",
@@ -60,21 +60,21 @@
                          },
     "validation_policy":  {
                               "schema_version":  2,
-                              "validation_plan_sha256":  "a6237d8af0c5001d1e6614617422a56bb5638448a84fbff6e36387b11c5ae609",
+                              "validation_plan_sha256":  "4a4d143a4e5e6a52c4717c5542b2760955f0b3df1ba94aa23ccb87a78f586a29",
                               "profile":  "Personal",
-                              "release_lane":  "Fast Payload",
+                              "release_lane":  "Security",
                               "full_repository_required":  false
                           },
     "release_lane":  {
                          "schema_version":  1,
                          "evidence_present":  true,
-                         "lane":  "Fast Payload",
-                         "severity":  1,
-                         "base_commit":  "2e60f667f0a508589ff4ce9db7d5b50deb8340b3",
-                         "source_commit":  "eb80ab18553d1ec78b433511aba7164a70c9d937",
-                         "changed_path_count":  2,
-                         "lane_report_sha256":  "acba127f2734976af167274c40222026bce5ccf5d4d3b2fb2773fa1254470fb4",
-                         "gate_report_sha256":  "d1001da7947a6e2e854cd83d1fa4fae73136cf57197c2687ec526458ba8f4e10",
+                         "lane":  "Security",
+                         "severity":  3,
+                         "base_commit":  "ba772a91a3b3efb5051beaade6eb196c22a48285",
+                         "source_commit":  "42b9592174d314c28ce571d562ef01dbb4423983",
+                         "changed_path_count":  5,
+                         "lane_report_sha256":  "69cc4349994b3ddb534fe24b7552e98741e47ace591b854ecaed49a3bdcddd0f",
+                         "gate_report_sha256":  "91d6d9afe2ce62403f0382057e926949aae639bcb6acfc05f991d6187b434b88",
                          "gate_phase":  "CandidateReady",
                          "gate_status":  "passed",
                          "gate_success":  true,
@@ -129,11 +129,11 @@
                       {
                           "role":  "payload",
                           "arx_tag":  "arx23",
-                          "file_name":  "HalouPayload.2.1.249.arx23.dll",
-                          "relative_path":  "release/HalouPayload.2.1.249.arx23.dll",
-                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.249.arx23.dll",
+                          "file_name":  "HalouPayload.2.1.250.arx23.dll",
+                          "relative_path":  "release/HalouPayload.2.1.250.arx23.dll",
+                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.250.arx23.dll",
                           "size":  2863104,
-                          "sha256":  "af3e711f1101f0dafc6aa1ed4116e7e938299123c425b54bbac6d6d797289fcb",
+                          "sha256":  "83c16e89c989cb5ae21ee834d59747f026916e9aafc99ab4352f7611b8856e40",
                           "min_host_api":  2,
                           "protection_profile":  "obfuscar-free-baseline"
                       },
@@ -162,11 +162,11 @@
                       {
                           "role":  "payload",
                           "arx_tag":  "arx24",
-                          "file_name":  "HalouPayload.2.1.249.arx24.dll",
-                          "relative_path":  "release/HalouPayload.2.1.249.arx24.dll",
-                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.249.arx24.dll",
+                          "file_name":  "HalouPayload.2.1.250.arx24.dll",
+                          "relative_path":  "release/HalouPayload.2.1.250.arx24.dll",
+                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.250.arx24.dll",
                           "size":  2863104,
-                          "sha256":  "2b2d01b0573154d0bc594c54631f0b57b399b311ad06a81f329f57d9d21586fb",
+                          "sha256":  "e98b660593508274c8d1b57a5dbc7afc4dcb5041c0844405516750b90ed4fb21",
                           "min_host_api":  2,
                           "protection_profile":  "obfuscar-free-baseline"
                       },
@@ -195,11 +195,11 @@
                       {
                           "role":  "payload",
                           "arx_tag":  "arx242",
-                          "file_name":  "HalouPayload.2.1.249.arx242.dll",
-                          "relative_path":  "release/HalouPayload.2.1.249.arx242.dll",
-                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.249.arx242.dll",
+                          "file_name":  "HalouPayload.2.1.250.arx242.dll",
+                          "relative_path":  "release/HalouPayload.2.1.250.arx242.dll",
+                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.250.arx242.dll",
                           "size":  2863104,
-                          "sha256":  "af39659aaaa736d84a43b8892685f4ca6089a4aa4026dc34fe8ea006476cfa25",
+                          "sha256":  "6ce780a626f69dc12a6b42bfb6ee05526165b2aa9e7a25859676081b1f552568",
                           "min_host_api":  2,
                           "protection_profile":  "obfuscar-free-baseline"
                       },
@@ -228,11 +228,11 @@
                       {
                           "role":  "payload",
                           "arx_tag":  "arx25",
-                          "file_name":  "HalouPayload.2.1.249.arx25.dll",
-                          "relative_path":  "release/HalouPayload.2.1.249.arx25.dll",
-                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.249.arx25.dll",
-                          "size":  2853888,
-                          "sha256":  "55e3b26d444fc594a35019d91b45ccb71eb5d6fe6119ff27474b5b9e68cf8c85",
+                          "file_name":  "HalouPayload.2.1.250.arx25.dll",
+                          "relative_path":  "release/HalouPayload.2.1.250.arx25.dll",
+                          "download_url":  "https://halou-auth-cn.pages.dev/payload/HalouPayload.2.1.250.arx25.dll",
+                          "size":  2854400,
+                          "sha256":  "6112027c0e780d113bb8c34b8c1da07128e21f9b3fa950ce4bdebe9548732e4d",
                           "min_host_api":  2,
                           "protection_profile":  "obfuscar-free-baseline"
                       },
@@ -264,8 +264,8 @@
                           "file_name":  "HalouSetup.exe",
                           "relative_path":  "release/HalouSetup.exe",
                           "download_url":  "",
-                          "size":  12233216,
-                          "sha256":  "80072579dbf6f8854914d7ae8d25a38461681d905bd09879b87f24a4fb078340",
+                          "size":  12233728,
+                          "sha256":  "628feac628b71c6e934c4cfc61b1ef7610824c3d2feffe4916f57950b1c5ace4",
                           "min_host_api":  0,
                           "protection_profile":  "none"
                       }
@@ -276,7 +276,7 @@
                       "key_scope":  "formal",
                       "canonicalization":  "halou-json-c14n-v1",
                       "public_key_fingerprint_sha256":  "566aebe392508da22642f838392a3ce820f7339234043a9447a94478f5baae25",
-                      "signed_payload_sha256":  "7ee21d9e8bc4cb4e40173204a302a4bac27aed49d8df4cf31479fc466b334ffe",
-                      "value":  "ZLKNSwuoaVYqHCF5Vv7QIg5bTx0imASAc3a7pj9zoBq05is80nuN9fIHWbUawXv2lQCx-3uw1CwJ89a99KGEqN2nuQiYcjoai_sC33kTT7Zo4308C3ssPTKxMB7wpVu1D1chX2KgHc-ICBurfN3WFAYa6df-tS1JKKrL7KdIaFuIvVAcgZa1kFZU6KkzogOQo8lM7v0Jtx7Mh7D1j91RoUHD7_zoWVP5KnPeqYiq9SHZ2BPutqBJ3xR1KfpzEPW-n_qndX5f_XB-yDjQ_WEiR8Vu_mfL8Hm2lSuBfsKwrGktIG-peukPOSekvoXMPjZnQdCofoMJ9GNN2r820C46zA"
+                      "signed_payload_sha256":  "d2cc26332cc91c8e31831206e6f98784c56fa71dd0fe61394b05ff8cfe5816b9",
+                      "value":  "nnBE2zZFpKyqM7sZiVLxAD7Ixl_0VPoQFv7TW4mLswrl5WACxwzofVbqsTY5MIoiEm9i7EfQ3DkAuvBaKa0saL22SG3j45tT7QseyjBx9L2ViDtMUrmI_3ICtOdy99xGdsDSqjlavtmKlESbtkuvwJo0a7rA9WziqzxqptOem_FgupnnVqbLwqiUDaNrGihIJIX8vJCsq9h7SzW2ySRf_WJqBq1Txb38Ow3Dc7RxcYC8KJj18NWem8KLuGgKbJ5DWR9ls4Q8fMK01X0m8-7JsnxPhIVla0fApLNoktd3ddiuglKftD_dfjBHWB0Amp1U48iH0lQ17tL411OfOgjy9g"
                   }
 }
